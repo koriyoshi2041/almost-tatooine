@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img"
+     aria-label="Hoth: frozen ice world illustration">
+  <defs>
+    <radialGradient id="hothSurf" cx="38%" cy="32%" r="70%">
+      <stop offset="0%"  stop-color="#f4fbff"/>
+      <stop offset="50%" stop-color="#9cc5dc"/>
+      <stop offset="100%" stop-color="#133046"/>
+    </radialGradient>
+    <radialGradient id="hothAtm" cx="50%" cy="50%" r="52%">
+      <stop offset="92%" stop-color="#9cc5dc" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#d5ecff" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="#030712"/>
+  <g fill="#ffe" opacity="0.55">
+    <circle cx="48"  cy="30"  r="0.9"/>
+    <circle cx="130" cy="48"  r="0.6"/>
+    <circle cx="280" cy="25"  r="1.0"/>
+    <circle cx="355" cy="80"  r="0.7"/>
+    <circle cx="42"  cy="350" r="0.5"/>
+    <circle cx="370" cy="350" r="0.7"/>
+  </g>
+  <circle cx="210" cy="220" r="125" fill="url(#hothSurf)"/>
+  <!-- polar caps -->
+  <ellipse cx="210" cy="115" rx="62" ry="10" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="210" cy="330" rx="74" ry="12" fill="#ffffff" opacity="0.7"/>
+  <!-- cracked ice lines -->
+  <g stroke="#8eb2c6" stroke-width="0.6" fill="none" opacity="0.75">
+    <path d="M120,200 Q175,190 235,210 Q275,222 310,205"/>
+    <path d="M108,235 Q170,248 220,236 Q268,224 312,240"/>
+    <path d="M125,265 Q180,270 230,260 Q275,252 305,266"/>
+    <path d="M160,160 Q180,150 200,160 Q215,170 215,190"/>
+  </g>
+  <!-- AT-AT silhouette (just a nod) -->
+  <g fill="#0a1824" opacity="0.85" transform="translate(300,268) scale(0.35)">
+    <rect x="-12" y="-4" width="26" height="8" rx="2"/>
+    <circle cx="-15" cy="-2" r="3"/>
+    <rect x="-12" y="4" width="3" height="10"/>
+    <rect x="-4" y="4" width="3" height="10"/>
+    <rect x="4" y="4" width="3" height="10"/>
+    <rect x="12" y="4" width="3" height="10"/>
+  </g>
+  <circle cx="210" cy="220" r="131" fill="url(#hothAtm)"/>
+  <path d="M210,95 A125,125 0 0,1 335,220 A125,125 0 0,1 210,345 A125,125 0 0,1 210,220 Z"
+        fill="#000" opacity="0.22"/>
+  <g font-family="Helvetica,sans-serif" fill="#d5ecff">
+    <text x="210" y="378" text-anchor="middle" font-size="18" letter-spacing="4"
+          font-weight="700">HOTH</text>
+    <text x="210" y="395" text-anchor="middle" font-size="8" opacity="0.75">
+      Frozen world -- 7,200 km -- 1.1 g -- best non-binary analog: Proxima Cen b
+    </text>
+  </g>
+</svg>

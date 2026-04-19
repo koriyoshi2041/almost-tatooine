@@ -1,0 +1,162 @@
+{
+  "_source": "NASA Exoplanet Archive (https://exoplanetarchive.ipac.caltech.edu/), cached subset",
+  "_license": "Public U.S. government data",
+  "_notes": "Values match the Planetary Systems Composite Parameters (PSCompPars) table. Each entry cites the primary discovery paper so downstream consumers can verify the numbers against their DOIs.",
+  "exoplanets": [
+    {
+      "name": "Kepler-16 b",
+      "discovery_year": 2011,
+      "discovery_doi": "10.1126/science.1210923",
+      "discovery_paper": "Doyle et al., Science 333, 1602 (2011)",
+      "radius_earth": 8.459,
+      "mass_earth": 105.84,
+      "orbital_period_days": 228.776,
+      "semimajor_axis_au": 0.7048,
+      "equilibrium_temp_K": 188,
+      "planet_class": "gas_giant",
+      "host": {
+        "name": "Kepler-16 (AB)",
+        "binary": true,
+        "primary": {"spectral_type": "K", "mass_sun": 0.6897, "radius_sun": 0.6489, "teff_K": 4450},
+        "secondary": {"spectral_type": "M", "mass_sun": 0.20255, "radius_sun": 0.22623, "teff_K": 3311},
+        "binary_period_days": 41.078,
+        "binary_semimajor_axis_au": 0.22431
+      },
+      "distance_pc": 75.0,
+      "notes": "NASA/Smithsonian's informal 'Tatooine': the first unambiguously detected circumbinary planet around a main-sequence pair."
+    },
+    {
+      "name": "Proxima Cen b",
+      "discovery_year": 2016,
+      "discovery_doi": "10.1038/nature19106",
+      "discovery_paper": "Anglada-Escude et al., Nature 536, 437 (2016)",
+      "radius_earth": 1.03,
+      "mass_earth": 1.07,
+      "orbital_period_days": 11.1868,
+      "semimajor_axis_au": 0.04856,
+      "equilibrium_temp_K": 234,
+      "planet_class": "terrestrial",
+      "host": {
+        "name": "Proxima Centauri",
+        "binary": false,
+        "primary": {"spectral_type": "M5.5V", "mass_sun": 0.1221, "radius_sun": 0.1542, "teff_K": 3042}
+      },
+      "distance_pc": 1.301,
+      "notes": "The closest-known exoplanet; Earth-mass, in the habitable zone of the nearest star to the Sun."
+    },
+    {
+      "name": "TRAPPIST-1 e",
+      "discovery_year": 2017,
+      "discovery_doi": "10.1038/nature21360",
+      "discovery_paper": "Gillon et al., Nature 542, 456 (2017)",
+      "radius_earth": 0.920,
+      "mass_earth": 0.692,
+      "orbital_period_days": 6.099,
+      "semimajor_axis_au": 0.02925,
+      "equilibrium_temp_K": 251,
+      "planet_class": "terrestrial",
+      "host": {
+        "name": "TRAPPIST-1",
+        "binary": false,
+        "primary": {"spectral_type": "M8V", "mass_sun": 0.0898, "radius_sun": 0.1192, "teff_K": 2566}
+      },
+      "distance_pc": 12.43,
+      "notes": "Fourth planet of the ultracool dwarf TRAPPIST-1; highest Earth-similarity score in NASA's public catalogue as of 2024."
+    },
+    {
+      "name": "Kepler-22 b",
+      "discovery_year": 2012,
+      "discovery_doi": "10.1088/0004-637X/745/2/120",
+      "discovery_paper": "Borucki et al., ApJ 745, 120 (2012)",
+      "radius_earth": 2.38,
+      "mass_earth": 36.0,
+      "orbital_period_days": 289.862,
+      "semimajor_axis_au": 0.849,
+      "equilibrium_temp_K": 262,
+      "planet_class": "super-earth_or_mini-neptune",
+      "host": {
+        "name": "Kepler-22",
+        "binary": false,
+        "primary": {"spectral_type": "G5V", "mass_sun": 0.970, "radius_sun": 0.979, "teff_K": 5518}
+      },
+      "distance_pc": 190.0,
+      "notes": "First Kepler planet confirmed in the habitable zone of a Sun-like star."
+    },
+    {
+      "name": "Kepler-70 b",
+      "discovery_year": 2011,
+      "discovery_doi": "10.1038/nature10631",
+      "discovery_paper": "Charpinet et al., Nature 480, 496 (2011)",
+      "radius_earth": 0.759,
+      "mass_earth": 0.440,
+      "orbital_period_days": 0.2401,
+      "semimajor_axis_au": 0.006,
+      "equilibrium_temp_K": 7143,
+      "planet_class": "ultra-short-period",
+      "host": {
+        "name": "Kepler-70",
+        "binary": false,
+        "primary": {"spectral_type": "sdB", "mass_sun": 0.496, "radius_sun": 0.203, "teff_K": 27730}
+      },
+      "distance_pc": 1180.0,
+      "notes": "Hottest exoplanet candidate ever reported; detection later disputed as stellar pulsation artifact (Krzesinski 2015). Kept for honest failure-mode comparisons."
+    },
+    {
+      "name": "51 Pegasi b",
+      "discovery_year": 1995,
+      "discovery_doi": "10.1038/378355a0",
+      "discovery_paper": "Mayor & Queloz, Nature 378, 355 (1995) — Nobel Prize in Physics 2019",
+      "radius_earth": 21.31,
+      "mass_earth": 150.0,
+      "orbital_period_days": 4.231,
+      "semimajor_axis_au": 0.0527,
+      "equilibrium_temp_K": 1284,
+      "planet_class": "hot_jupiter",
+      "host": {
+        "name": "51 Pegasi",
+        "binary": false,
+        "primary": {"spectral_type": "G2IV", "mass_sun": 1.11, "radius_sun": 1.237, "teff_K": 5768}
+      },
+      "distance_pc": 15.61,
+      "notes": "The first exoplanet discovered around a Sun-like star. A hot Jupiter, because the universe is weirder than Ptolemy guessed."
+    },
+    {
+      "name": "55 Cancri e",
+      "discovery_year": 2004,
+      "discovery_doi": "10.1086/425561",
+      "discovery_paper": "McArthur et al., ApJL 614, L81 (2004)",
+      "radius_earth": 1.875,
+      "mass_earth": 8.08,
+      "orbital_period_days": 0.7365,
+      "semimajor_axis_au": 0.01544,
+      "equilibrium_temp_K": 1950,
+      "planet_class": "lava_world",
+      "host": {
+        "name": "55 Cancri A",
+        "binary": true,
+        "primary": {"spectral_type": "G8V", "mass_sun": 0.905, "radius_sun": 0.943, "teff_K": 5172}
+      },
+      "distance_pc": 12.59,
+      "notes": "Dayside temperature ~2400 K; tidally locked magma ocean hemisphere. Plausible Mustafar analogue by temperature alone."
+    },
+    {
+      "name": "Kepler-442 b",
+      "discovery_year": 2015,
+      "discovery_doi": "10.1088/0004-637X/800/2/99",
+      "discovery_paper": "Torres et al., ApJ 800, 99 (2015)",
+      "radius_earth": 1.34,
+      "mass_earth": 2.34,
+      "orbital_period_days": 112.305,
+      "semimajor_axis_au": 0.409,
+      "equilibrium_temp_K": 233,
+      "planet_class": "terrestrial",
+      "host": {
+        "name": "Kepler-442",
+        "binary": false,
+        "primary": {"spectral_type": "K", "mass_sun": 0.609, "radius_sun": 0.598, "teff_K": 4402}
+      },
+      "distance_pc": 370.0,
+      "notes": "Among the highest-ranked habitable-zone candidates in the Kepler sample (ESI ~ 0.84)."
+    }
+  ]
+}

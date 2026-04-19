@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img"
+     aria-label="Coruscant: world-city illustration">
+  <defs>
+    <radialGradient id="corSurf" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#83a6d9"/>
+      <stop offset="45%" stop-color="#3d5a85"/>
+      <stop offset="100%" stop-color="#0a1429"/>
+    </radialGradient>
+    <radialGradient id="corAtm" cx="50%" cy="50%" r="52%">
+      <stop offset="92%" stop-color="#83a6d9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#c7d9f0" stop-opacity="0.22"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="#050611"/>
+  <!-- stars -->
+  <g fill="#ffe" opacity="0.55">
+    <circle cx="60"  cy="55"  r="0.8"/>
+    <circle cx="130" cy="30"  r="0.6"/>
+    <circle cx="300" cy="45"  r="1.0"/>
+    <circle cx="365" cy="85"  r="0.7"/>
+    <circle cx="32"  cy="350" r="0.5"/>
+    <circle cx="370" cy="360" r="0.7"/>
+  </g>
+  <!-- planet globe -->
+  <circle cx="210" cy="220" r="130" fill="url(#corSurf)"/>
+  <!-- city grid (mesh of short lines) -->
+  <g stroke="#ffd87a" stroke-width="0.35" opacity="0.55">
+    <line x1="95" y1="180" x2="325" y2="180"/>
+    <line x1="95" y1="210" x2="325" y2="210"/>
+    <line x1="95" y1="240" x2="325" y2="240"/>
+    <line x1="95" y1="270" x2="325" y2="270"/>
+    <line x1="125" y1="130" x2="125" y2="320"/>
+    <line x1="165" y1="120" x2="165" y2="330"/>
+    <line x1="210" y1="110" x2="210" y2="340"/>
+    <line x1="255" y1="120" x2="255" y2="330"/>
+    <line x1="295" y1="130" x2="295" y2="320"/>
+  </g>
+  <!-- glittering night-side city lights -->
+  <g fill="#ffd87a" opacity="0.9">
+    <circle cx="110" cy="205" r="0.9"/>
+    <circle cx="138" cy="195" r="1.1"/>
+    <circle cx="158" cy="220" r="0.8"/>
+    <circle cx="185" cy="188" r="1.1"/>
+    <circle cx="200" cy="225" r="1.2"/>
+    <circle cx="220" cy="208" r="1.0"/>
+    <circle cx="240" cy="230" r="1.2"/>
+    <circle cx="258" cy="198" r="0.8"/>
+    <circle cx="278" cy="220" r="1.0"/>
+    <circle cx="302" cy="205" r="1.1"/>
+    <circle cx="160" cy="260" r="0.8"/>
+    <circle cx="198" cy="272" r="1.2"/>
+    <circle cx="232" cy="264" r="1.0"/>
+    <circle cx="270" cy="274" r="0.9"/>
+    <circle cx="295" cy="252" r="0.8"/>
+  </g>
+  <!-- wisps of heat (the heat budget thesis) -->
+  <g stroke="#d55e00" stroke-width="1.2" fill="none" opacity="0.45">
+    <path d="M100,105 Q120,90 140,105 Q160,120 180,100"/>
+    <path d="M240,95 Q260,80 280,95 Q300,115 320,100"/>
+  </g>
+  <!-- atm glow -->
+  <circle cx="210" cy="220" r="136" fill="url(#corAtm)"/>
+  <path d="M210,95 A130,130 0 0,1 340,220 A130,130 0 0,1 210,350 A130,130 0 0,1 210,220 Z"
+        fill="#000" opacity="0.22"/>
+
+  <g font-family="Helvetica,sans-serif" fill="#c7d9f0">
+    <text x="210" y="378" text-anchor="middle" font-size="18" letter-spacing="4"
+          font-weight="700">CORUSCANT</text>
+    <text x="210" y="395" text-anchor="middle" font-size="8" opacity="0.75">
+      Ecumenopolis -- 12,240 km -- 1 trillion residents -- heat-budget violator
+    </text>
+  </g>
+</svg>
